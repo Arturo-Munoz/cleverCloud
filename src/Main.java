@@ -25,7 +25,11 @@ public class Main {
                     System.out.println("Ingrese la palabra a evaluar: ");
                     String palabra = sc.nextLine();
                     Boolean resultado = fun.isPalindrome(palabra);
-                    System.out.println("resultado = " + resultado);
+                    if (resultado == true) {
+                        System.out.println("la palabra " + palabra + " si es palindromo.");
+                    }else{
+                        System.out.println("la palabra " + palabra + " no es palindromo.");
+                    }
 
                     break;
                 case 3:
